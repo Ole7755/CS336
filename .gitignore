@@ -1,0 +1,58 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python build and coverage outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Downloaded datasets at the project or assignment root
+# Keep small test fixtures elsewhere available to Git.
+/data/
+/datasets/
+/[Aa]ssignment*/data/
+/[Aa]ssignment*/datasets/
+
+# Training outputs, model weights, and experiment logs
+checkpoints/
+outputs/
+runs/
+logs/
+wandb/
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.tfevents.*
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+._*
+Thumbs.db
